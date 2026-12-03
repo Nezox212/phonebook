@@ -1,0 +1,40 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Анна Иванова",
+      "phone": "+7 900 111-22-33",
+      "email": "anna@mail.ru",
+      "favorite": false
+    },
+    {
+      "id": "3",
+      "name": "Вера Сидорова",
+      "phone": "+7 900 333-44-55",
+      "email": "vera@mail.ru",
+      "favorite": false
+    },
+    {
+      "id": "4",
+      "name": "Глеб Кузнецов",
+      "phone": "+7 900 444-55-66",
+      "email": "gleb@mail.ru",
+      "favorite": true
+    },
+    {
+      "id": "5",
+      "name": "Дарья Смирнова",
+      "phone": "+7 900 555-66-77",
+      "email": "daria@mail.ru",
+      "favorite": true
+    },
+    {
+      "id": "6",
+      "name": "Егор Волков",
+      "phone": "+7 900 666-77-88",
+      "email": "egor@mail.ru",
+      "favorite": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
